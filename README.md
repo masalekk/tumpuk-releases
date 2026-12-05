@@ -63,7 +63,7 @@ Biar adil, ini sisi enak dan tidak enaknya memakai Tumpuk:
 
 - Satu aplikasi untuk banyak akun dan banyak layanan AI, tidak perlu lagi juggling tab browser.
 - Sesi tiap akun benar-benar terpisah, termasuk proxy per akun kalau kamu pakai.
-- Jalan di Windows, macOS, Android, dan iOS dengan data yang sama gayanya.
+- Jalan di Windows, macOS, Android, dan iOS dengan tampilan dan data yang konsisten.
 - Bahasa Indonesia penuh, jadi tidak perlu menebak-nebak arti menu.
 - Fitur VIP-nya bukan sekadar membuka kunci fitur lama, tapi fitur baru yang memang terasa bedanya, terutama Compare Mode dan Auto Failover.
 - Lisensi VIP bisa dipakai offline dan ada masa tenggang 7 hari.
